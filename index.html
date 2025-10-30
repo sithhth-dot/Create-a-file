@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload Service</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1><i class="fas fa-cloud-upload-alt"></i> File Upload Service</h1>
+                <p>Securely upload your files with our fast and reliable service</p>
+            </div>
+            
+            <div class="content">
+                <div class="upload-area" id="uploadArea">
+                    <i class="fas fa-file-upload"></i>
+                    <h3>Drag & Drop your file here</h3>
+                    <p>or click to browse files</p>
+                    <button class="browse-btn">Browse Files</button>
+                    <input type="file" class="file-input" id="fileInput">
+                </div>
+                
+                <div class="selected-file" id="selectedFile">
+                    <div class="file-info">
+                        <i class="fas fa-file-image file-icon"></i>
+                        <div class="file-details">
+                            <h4 id="fileName">File Name</h4>
+                            <p id="fileSize">File Size</p>
+                        </div>
+                    </div>
+                    <button class="remove-file" id="removeFile">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <button class="upload-btn" id="uploadBtn" disabled>
+                    <i class="fas fa-upload"></i> Upload File
+                </button>
+                
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                    </div>
+                    <div class="progress-text" id="progressText">0%</div>
+                </div>
+                
+                <div class="result success" id="successResult">
+                    <h3><i class="fas fa-check-circle"></i> Upload Successful!</h3>
+                    <p>Your file has been uploaded successfully.</p>
+                    <div class="file-url" id="fileUrl">https://sii3.top/api/upload.php/files/example.png</div>
+                    <button class="copy-btn" id="copyBtn">Copy URL</button>
+                </div>
+                
+                <div class="result error" id="errorResult">
+                    <h3><i class="fas fa-exclamation-circle"></i> Upload Failed</h3>
+                    <p id="errorMessage">There was an error uploading your file. Please try again.</p>
+                </div>
+                
+                <div class="info-section">
+                    <h3><i class="fas fa-info-circle"></i> Service Information</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-user"></i>
+                            <span>Owner: @sithhth</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-headset"></i>
+                            <span>Support: @zDarkAI</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-bullhorn"></i>
+                            <span>Channel: @DarkAIx</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-rocket"></i>
+                            <span>Boost: T.me/boost/DarkAIx</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Powered by <a href="https://sii3.top/api/upload.php" target="_blank">File Upload API</a> | Designed with <i class="fas fa-heart"></i></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
